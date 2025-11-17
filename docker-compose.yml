@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hospital-frontend:latest
+    ports:
+      - "8080:80"       # host:container — open http://localhost:8080
+    restart: unless-stopped
